@@ -1,8 +1,8 @@
 /*
 
 Project - LRU Cache implementation 
-Name - Ayush Agarwal 
-College - IIT BHU Varanasi 
+Name - Umesh N Ayachutala
+College - IIT Madras
 
 */
 #include <iostream>
